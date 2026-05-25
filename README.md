@@ -2,6 +2,8 @@
 
 An adversarial sandbox that routes user-submitted prompts through a 3-stage local defense pipeline and certifies them as **safe** or **blocked**. No external API calls — every defense runs entirely on your machine.
 
+**[Live Demo](https://atharvapingale-jailbreak-defender-app-qmc5ye.streamlit.app/)**
+
 ---
 
 ## Quickstart
